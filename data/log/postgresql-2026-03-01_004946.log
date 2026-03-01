@@ -1,0 +1,19 @@
+2026-03-01 00:49:46 +07 LOG:  database system was interrupted; last known up at 2026-02-28 20:42:37 +07
+2026-03-01 00:49:46 +07 FATAL:  the database system is starting up
+2026-03-01 00:49:47 +07 LOG:  database system was not properly shut down; automatic recovery in progress
+2026-03-01 00:49:47 +07 LOG:  redo starts at 0/1E86638
+2026-03-01 00:49:47 +07 LOG:  invalid record length at 0/1E86740: expected at least 24, got 0
+2026-03-01 00:49:47 +07 LOG:  redo done at 0/1E86708 system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.00 s
+2026-03-01 00:49:47 +07 LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-03-01 00:49:47 +07 LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.002 s, total=0.009 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1E86740, redo lsn=0/1E86740
+2026-03-01 00:54:47 +07 LOG:  checkpoint starting: time
+2026-03-01 00:54:49 +07 LOG:  checkpoint complete: wrote 18 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.977 s, sync=0.012 s, total=2.015 s; sync files=16, longest=0.002 s, average=0.001 s; distance=95 kB, estimate=95 kB; lsn=0/1E9E4D0, redo lsn=0/1E9E478
+2026-03-01 01:39:47 +07 LOG:  checkpoint starting: time
+2026-03-01 01:39:47 +07 LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.546 s, sync=0.008 s, total=0.583 s; sync files=4, longest=0.005 s, average=0.002 s; distance=23 kB, estimate=88 kB; lsn=0/1EA4150, redo lsn=0/1EA40F8
+2026-03-01 01:51:12 +07 LOG:  invalid length of startup packet
+2026-03-01 01:51:13 +07 LOG:  invalid length of startup packet
+2026-03-01 01:51:18 +07 LOG:  invalid length of startup packet
+2026-03-01 02:04:27 +07 LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-03-01 02:04:27 +07 LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	

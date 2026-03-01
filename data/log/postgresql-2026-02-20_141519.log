@@ -1,0 +1,12 @@
+2026-02-20 14:15:19 +07 LOG:  database system was shut down at 2026-02-20 14:15:02 +07
+2026-02-20 14:20:19 +07 LOG:  checkpoint starting: time
+2026-02-20 14:20:24 +07 LOG:  checkpoint complete: wrote 43 buffers (0.3%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.752 s, sync=0.009 s, total=4.776 s; sync files=11, longest=0.002 s, average=0.001 s; distance=333 kB, estimate=333 kB; lsn=0/1844C28, redo lsn=0/1844BD0
+2026-02-20 19:39:51 +07 ERROR:  schema "pgagent" does not exist
+2026-02-20 19:39:51 +07 STATEMENT:  SELECT has_schema_privilege('pgagent', 'USAGE')
+2026-02-20 19:42:05 +07 LOG:  checkpoint starting: time
+2026-02-20 19:42:22 +07 LOG:  checkpoint complete: wrote 153 buffers (0.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=16.765 s, sync=0.057 s, total=16.837 s; sync files=111, longest=0.005 s, average=0.001 s; distance=853 kB, estimate=853 kB; lsn=0/191A3C0, redo lsn=0/191A330
+2026-02-20 19:43:04 +07 LOG:  shutting down
+2026-02-20 19:43:04 +07 LOG:  checkpoint starting: shutdown immediate
+2026-02-20 19:43:04 +07 FATAL:  terminating connection due to administrator command
+2026-02-20 19:43:04 +07 ERROR:  canceling statement due to user request
+2026-02-20 19:43:04 +07 PANIC:  concurrent write-ahead log activity while database system is shutting down

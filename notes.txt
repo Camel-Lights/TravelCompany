@@ -1,0 +1,66 @@
+Folder structure:
+data - server&database
+public - HTML, css, images (sent to browser logic)
+routes - routing logic
+views - HTML page template (user view)
+
+file:
+server.js - main entry point (server startup, browser connection/request)
+.env - sensitive info (login)
+
+The server.js script line by line:
+jsconst express = require('express');
+Imports the Express package so you can use it.
+jsconst app = express();
+Creates your actual server application.
+jsapp.use(express.urlencoded({ extended: true }));
+Tells the server to understand form data sent from HTML forms (like your login form).
+jsapp.use(express.static('public'));
+Tells the server to automatically serve any files inside your public folder directly to the browser.
+jsapp.listen(3000, () => {
+    console.log('Server running on http://localhost:3000');
+});
+Starts the server and tells it to listen for requests on port 3000. The message in the console confirms it's running.
+
+---------------
+
+the database needs to be more complicated. the prof asked to have a bus travel ticket buying and full bus rental function. there also needs to be an accounting and sales entity/department thing but my group mates havent send me the complete erd so can we do a place holder database and dont make anything to concrete? right now i just want the login page then show a simple bus schedule table like in excel.
+
+3:05 AM
+That makes total sense! Let's keep the database simple and placeholder-y for now, and focus on getting the login page working and showing a basic bus schedule table.
+
+Here's what we'll set up for now:
+
+Placeholder tables (just enough to work with):
+
+users — for login
+schedules — a simple bus schedule table to display after login
+Once your group sends the full ERD, you can expand from there without breaking what we've already built.
+
+Go ahead and run this in psql or pgAdmin:
+
+sql
+CREATE DATABASE travel_bus_rental;
+
+\c travel_bus_rental
+
+CREATE TABLE users (
+    id SERIAL PRIMARY KEY,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    password_hash TEXT NOT NULL,
+    role VARCHAR(10) DEFAULT 'admin'
+);
+
+CREATE TABLE schedules (
+    id SERIAL PRIMARY KEY,
+    bus_number VARCHAR(20),
+    origin VARCHAR(100),
+    destination VARCHAR(100),
+    departure_time TIMESTAMP,
+    arrival_time TIMESTAMP,
+    price NUMERIC(10,2),
+    seats_available INT
+);
+
+
+---------

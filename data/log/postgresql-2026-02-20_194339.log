@@ -1,0 +1,10 @@
+2026-02-20 19:43:39 +07 LOG:  database system shutdown was interrupted; last known up at 2026-02-20 19:43:04 +07
+2026-02-20 19:43:40 +07 FATAL:  the database system is starting up
+2026-02-20 19:43:40 +07 LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-20 19:43:40 +07 LOG:  redo starts at 0/191A330
+2026-02-20 19:43:40 +07 LOG:  invalid record length at 0/191DCE0: expected at least 24, got 0
+2026-02-20 19:43:40 +07 LOG:  redo done at 0/191DC68 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-02-20 19:43:40 +07 LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-20 19:43:40 +07 LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.008 s, total=0.021 s; sync files=5, longest=0.003 s, average=0.002 s; distance=14 kB, estimate=14 kB; lsn=0/191DCE0, redo lsn=0/191DCE0
+2026-02-20 19:48:40 +07 LOG:  checkpoint starting: time
+2026-02-20 19:48:43 +07 LOG:  checkpoint complete: wrote 28 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.052 s, sync=0.016 s, total=3.095 s; sync files=24, longest=0.002 s, average=0.001 s; distance=123 kB, estimate=123 kB; lsn=0/193C9D0, redo lsn=0/193C978
